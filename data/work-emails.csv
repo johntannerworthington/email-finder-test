@@ -1,0 +1,38 @@
+rank,tool,people_found,people_tested,found_pct,emails_returned,bounceban_deliverable,bounceban_risky,bounceban_undeliverable,bounce_pct,check_again,price_per_1000_usd,unlimited_plan,unlimited_limit,price_page,run_through
+1,Pipecorn,890,1296,68.7,913,891,14,8,0.9,No,30,,,https://www.pipecorn.com/pricing,Clay
+2,Lunar,873,1296,67.4,907,879,8,20,2.2,No,6.11,,,https://www.lunar.io/pricing,Clay
+3,FullEnrich,856,1296,66.0,932,883,14,35,3.8,Only the ones it flags,35,,,https://fullenrich.com/pricing,Clay
+4,Surfe,854,1296,65.9,879,841,23,15,1.7,No,34.5,,,https://www.surfe.com/pricing,Clay
+5,AirScale,848,1296,65.4,883,872,3,8,0.9,No,15.1,,,https://airscale.io/pricing,Treg
+6,AnyMailFinder,842,1296,65.0,857,844,7,6,0.7,No,7.99,,,https://anymailfinder.com/pricing,Treg
+7,EnrichCRM,835,1296,64.4,858,837,7,14,1.6,No,33.35,,,https://www.enrich-crm.com/pricing,Clay
+8,Zeliq,833,1296,64.3,921,866,12,43,4.7,Only the ones it flags,57.5,,,https://www.zeliq.com/pricing,Clay
+9,Datagma,832,1296,64.2,854,834,7,13,1.5,No,9.29,,,https://datagma.com/pricing,Clay
+10,Smarte,830,1296,64.0,964,834,22,108,11.2,Yes,260,,,https://www.smarte.pro/pricing,Clay
+11,Findymail,822,1296,63.4,844,817,10,17,2.0,No,8.49,,,https://www.findymail.com/pricing,Clay
+12,Leadsforge,788,1296,60.8,963,791,26,146,15.2,Yes,24.5,,,https://www.leadsforge.ai/pricing,Treg
+13,Wiza,781,1296,60.3,835,812,17,6,0.7,No,50,"$83/mo, paid yearly","but only 2,500 exports a month",https://wiza.co/pricing,Clay
+14,LimaData,775,1296,59.8,978,766,16,196,20.0,Yes,10,,,https://limadata.com/pricing,Treg
+15,Enrow,767,1296,59.2,780,761,9,10,1.3,No,7.94,,,https://enrow.io/pricing,Clay
+16,BetterContact,764,1296,59.0,884,769,4,111,12.6,Only the ones it flags,35.8,,,https://bettercontact.rocks/pricing,Clay
+17,Forager,761,1296,58.7,782,774,3,5,0.6,No,55.6,,,https://forager.ai/pricing,Treg
+18,Apollo,726,1296,56.0,829,762,19,48,5.8,Yes,16,,,https://www.apollo.io/pricing,Apollo connector
+19,Hunter,724,1296,55.9,902,704,21,177,19.6,Only the ones it flags,12,,,https://hunter.io/pricing,Clay
+20,Dropcontact,718,1296,55.4,756,707,33,16,2.1,No,17.24,,,https://www.dropcontact.com/pricing,Clay
+21,Tomba,699,1296,53.9,771,687,12,72,9.3,Yes,8.99,,,https://tomba.io/pricing,Treg
+22,Filtrat,691,1296,53.3,708,687,5,16,2.3,No,5,,,https://filtrat.io/pricing,Treg
+23,OrbiSearch,687,1296,53.0,695,686,1,8,1.2,No,2.49,$249/mo,"10,000 searches a day",https://orbisearch.com/pricing,Treg
+24,LeadMagic,678,1296,52.3,685,678,1,6,0.9,No,8.49,,,https://leadmagic.io/pricing,Clay
+25,Icypeas,627,1296,48.4,635,623,4,8,1.3,No,4.99,,,https://www.icypeas.com/pricing,Clay
+26,Data Legion,598,1296,46.1,975,679,31,265,27.2,Yes,50,,,https://www.datalegion.ai/pricing,Treg
+27,Dropleads,596,1296,46.0,825,587,19,219,26.5,Only the ones it flags,6.19,,,https://www.dropleads.io/,Treg
+28,Crawl4AI,560,1296,43.2,591,558,5,28,4.7,Only the ones it flags,0.99,,,https://treg.to,Treg
+29,MoltSets,557,1296,43.0,583,568,9,6,1.0,No,0.97,$397/mo,"150,000 every 5 hours. $97 covers 15,000",https://moltsets.com/pricing,Treg
+30,AI Ark,548,1296,42.3,557,553,4,0,0.0,No,3.65,,,https://ai-ark.com/pricing,own API key
+31,QuickEnrich,545,1296,42.1,554,549,4,1,0.2,No,0.99,$399/mo,"no cap. $99 covers 200,000",https://quickenrich.io/pricing,own API key
+32,Openmart,516,1296,39.8,534,524,4,6,1.1,No,9,,,https://www.openmart.com/pricing,Clay
+33,Kitt,508,1296,39.2,630,504,4,122,19.4,Yes,5,Free,for one person. Limits not shown,https://trykitt.ai/pricing,Clay
+34,Snov,492,1296,38.0,555,490,21,44,7.9,Only the ones it flags,7.38,,,https://snov.io/pricing,Clay
+35,GetLeads,485,1296,37.4,584,476,11,97,16.6,Yes,4.97,$497/mo,no cap shown,https://www.getleads.io/pricing/,GetLeads API
+36,Prospeo,459,1296,35.4,473,464,4,5,1.1,No,16.6,,,https://prospeo.io/pricing,Clay
+37,Blitz,412,1296,31.8,430,424,1,5,1.2,No,0.99,$499/mo,"5 million a month. $99 covers 200,000",https://blitz-api.ai/pricing,own API key

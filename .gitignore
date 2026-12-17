@@ -1,0 +1,14 @@
+# Real people's names and emails, private notes and the original working files. Never commit these.
+private/
+pipeline/
+skills/
+code/out/
+code/out_gl/
+code/clay/
+code/*.json
+!code/clay_actions.json
+code/*.csv
+!code/people.example.csv
+__pycache__/
+.env
+.DS_Store
