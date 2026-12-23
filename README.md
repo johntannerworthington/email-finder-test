@@ -17,22 +17,35 @@ The results page is `page/index.html`. Download it and open it in a browser.
 
 | Folder | What it holds |
 |---|---|
-| `data/` | The results as spreadsheets. Totals only, no people |
+| `data/` | The results as spreadsheets, and `people-tested.csv`, the people every tool was given |
 | `docs/methodology.md` | Who we tested, how we counted, and what the test can't tell you |
 | `docs/sources.md` | Every tool, service and price page |
 | `page/` | The results page |
-| `code/` | Scripts to run the same test on your own list |
+| `code/` | Scripts to run the same test, on our list or your own |
 
-We can't share the people we tested, because those are real names and emails. Use your own list. You'll get your own numbers, which matter more for you anyway.
+## Test your own tool on the same people
 
-## Run it on your own list
+`data/people-tested.csv` is the list every tool was given: 1,296 people, each with a name, the company website, the company name, the group they are in, and who found them (ListMiner or Apollo). 1,235 also have a LinkedIn address. No emails are in this repo: the emails are what the tools returned.
+
+To compare fairly, give your tool what our tools got and nothing more:
+
+- **Work emails: the name and the company website only.** Do not give your tool the LinkedIn address, and do not use it to look the person up first. No work email tool in this test had it. A result that used it can't be compared with ours.
+- **Personal emails: the LinkedIn address only.** This ranking uses the 961 people outside the Houston group.
+
+Then count the way we did. A person is found when your tool returned an address that BounceBan calls deliverable or risky. A work email must be at the company's own website domain. A personal email must be at a personal mail provider, such as Gmail. `data/work-emails-by-group.csv` and `personal-emails-by-group.csv` have every tool's count for each group, to put yours beside.
+
+Three things to keep in mind. Apollo looked up the 361 people who came from it by its own ID, so it had a head start on them. We ran on December 16 and 17, 2026, and emails stop working over time. And the list is public now, so a score from a tool tuned on it is not the same thing.
+
+These are real people. The list is here so that tools can be tested on it, not to be used as a list of people to contact.
+
+## Run our scripts
 
 You need Python 3 and the keys in `.env.example`. Copy that file to `.env` and fill it in. No Python packages to install.
 
 ```bash
 set -a; source .env; set +a
 cd code
-python3 make_people.py people.example.csv          # swap in your own list, same columns
+python3 make_people.py ../data/people-tested.csv   # our list. Or your own list, with the columns of people.example.csv
 CAP=5 python3 treg_tools.py anymailfinder,filtrat  # stop after $5. No names = every Treg tool
 python3 direct_tools.py quickenrich,blitz,aiark    # optional, own keys
 python3 getleads.py                                # optional, own key
@@ -55,4 +68,4 @@ Our ranking also accepted some emails at a second domain when we confirmed it wa
 
 ## Who made this
 
-We own ListMiner, which found most of the test people. It isn't ranked here. The sister test ranks tools that find the people in the first place, and ListMiner is in that one: [people-finder-test](https://github.com/johntannerworthington/people-finder-test).
+We own ListMiner, which found most of the test people. It isn't ranked here. The sister test ranks tools that find the people in the first place, and ListMiner is in that one: [people-finder-test-2026-12](https://github.com/johntannerworthington/people-finder-test-2026-12).

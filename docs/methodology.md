@@ -12,6 +12,8 @@
 | Software 48, manufacturing 48, finance 46, staffing 46, agencies 44, logistics 41 | 273 | Apollo. Owners and CEOs at companies with 11 to 1,000 staff |
 | 1,001–10,000 staff (41) and over 10,000 staff (47) | 88 | Apollo. VPs and directors |
 
+The list is `data/people-tested.csv`.
+
 The personal email ranking uses 961 people, which is everyone except Houston. Houston is left out because the first 10 personal tools were only run on 200 of those people.
 
 ## What each tool was given

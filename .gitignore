@@ -1,4 +1,5 @@
-# Real people's names and emails, private notes and the original working files. Never commit these.
+# The emails each tool returned, private notes and the original working files. Never commit these.
+# The people we tested (names, company websites, LinkedIn addresses) are in data/people-tested.csv. No emails go in this repo.
 private/
 pipeline/
 skills/
